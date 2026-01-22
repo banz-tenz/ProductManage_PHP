@@ -1,0 +1,263 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --nav-color:rgb(158, 218, 245);
+    --btn-padding: 12px 14px;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 300px auto;
+}
+
+nav {
+    background-color: var(--nav-color);
+    height: 100%;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: white;
+    border-bottom: 2px solid white;
+    padding-bottom: 4px;
+}
+
+.logo i {
+    height: 40px;
+    width: 40px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    
+}
+
+ul {
+    list-style-type: none;
+    margin-top: 8px;
+    padding: 0;
+}
+ul li{
+    margin-top: 4px;
+}
+ul li a {
+    display: block;
+    padding: var(--btn-padding);
+    border-radius: 4px;
+    color: blue;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all .2s linear;
+}
+
+ul li a.active,
+ul li a:hover {
+    background-color: rgba(0, 0, 255, 0.299);
+    border-left: 4px solid;
+    color: white;
+}
+
+.container{
+    padding: 0;
+}
+
+/* header */
+
+header {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--nav-color);
+    border-left: 2px solid white;
+    box-shadow: 0 0 8px gray;
+}
+
+.header-action{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.header-action .userProfile {
+    background-color: blue;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 100%;
+    color: white;
+}
+
+.userName{
+    font-weight: 600;
+}
+
+.logout {
+    padding: 8px 8px;
+    background-color: rgb(253, 74, 74);
+    color: white;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.main-content {
+    padding: 20px;
+    background-color: #f9fbff;
+    height: 100%;
+    min-height: 80vh;
+}
+
+.main-content .page-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-content .page-header div p {
+    color: rgb(153, 153, 153);
+}
+
+.main-content .page-header .create-btn {
+    padding: var(--btn-padding);
+    /* display: block; */
+    background-color: rgb(0, 148, 0);
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+}
+
+.promotion-list{
+    padding: 12px;
+    background-color: #edf0f8;
+    border-radius: 8px;
+    padding-top: 20px;
+}
+
+.promotion-list-header{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border-bottom: 1px solid gray;
+}
+
+.promotion-list-header i {
+    font-size: 26px;
+}
+
+.promotion-list-item {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+
+.promotion-item {
+    padding: 12px 20px;
+    border-left: 4px solid green;
+    margin-top: 20px;
+    background-color: #bbefb4;
+    min-height: 180px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 12px;
+}
+
+.promotion-item-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 56px;
+}
+
+.promotion-item .date {
+    color: gray;
+}
+
+.promotion-item .promotion-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+.promotion-item .promotion-info ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.promotion-item .promotion-info ul li,
+.promotion-info span {
+    padding: 4px 8px;
+    /* background-color: red; */
+    border-radius: 4px;
+}
+
+.product-btn {
+    background-color: green;
+    color: white;
+}
+
+.edit-btn {
+    background-color: orange;
+}
+
+.view-btn {
+    background-color: blue;
+    color: white;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+}
+
+.promotion-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.empty {
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    color: rgba(128, 128, 128, 0.619);
+    font-weight: 600;
+    gap: 4px;
+}

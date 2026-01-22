@@ -1,0 +1,12 @@
+# Database Files and Folder
+database/
+*.sql
+*.sql.gz
+*.sql.zip
+backup/
+database_backup/
+*.sqlite
+*.sqlite3
+
+# Keep this file!
+!.gitignore
